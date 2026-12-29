@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free Class 9 study notes, chapter explanations, diagrams and practice questions.">
+  <title>EduVerse 9 | Free Class 9 Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">E9</span> EduVerse <b>9</b></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+  <nav id="nav">
+    <a href="#subjects">Subjects</a><a href="#features">Features</a><a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">A FREE LEARNING SPACE FOR EVERY STUDENT</span>
+      <h1>Learn better.<br><span>Dream bigger.</span></h1>
+      <p>Clear Class 9 notes, helpful diagrams and practice questions — organised in one place.</p>
+      <a class="primary-btn" href="#subjects">Explore subjects ↓</a>
+      <p class="small-note">NCERT-aligned • Student-friendly • Free to use</p>
+    </div>
+    <div class="hero-art" aria-label="Books and learning illustration">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="book book-back">SCIENCE</div>
+      <div class="book book-mid">MATHS</div>
+      <div class="book book-front">LEARN<br>EVERY DAY ✦</div>
+      <span class="float float-a">π</span><span class="float float-b">H₂O</span><span class="float float-c">★</span>
+    </div>
+  </section>
+
+  <section class="section" id="subjects">
+    <div class="section-heading"><span class="eyebrow">YOUR CLASSROOM, ONLINE</span><h2>Explore subjects</h2><p>Choose a subject to see the available starter material.</p></div>
+    <div class="search-wrap"><label for="search">⌕</label><input id="search" type="search" placeholder="Search subjects or topics..."></div>
+    <div class="subject-grid" id="subjectGrid"></div>
+  </section>
+
+  <section class="section feature-section" id="features">
+    <div class="section-heading"><span class="eyebrow">MADE FOR LEARNING</span><h2>Everything in one place</h2></div>
+    <div class="feature-grid">
+      <article><span>📘</span><h3>Easy notes</h3><p>Short definitions, clear explanations and examples.</p></article>
+      <article><span>🧩</span><h3>Practice MCQs</h3><p>Check your understanding with questions and answers.</p></article>
+      <article><span>📈</span><h3>Visual learning</h3><p>Use diagrams, tables and simple charts to connect ideas.</p></article>
+      <article><span>🌍</span><h3>Open to everyone</h3><p>A free learning resource designed for students everywhere.</p></article>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div><span class="eyebrow">OUR PURPOSE</span><h2>Knowledge should be accessible.</h2></div>
+    <p>EduVerse 9 is a student learning project. Its goal is to make school topics easier to understand through original notes, examples and practice. Always check your school's current syllabus and prescribed textbook.</p>
+  </section>
+</main>
+
+<footer><a class="brand" href="#"><span class="brand-mark">E9</span> EduVerse <b>9</b></a><p>Made for curious minds. © <span id="year"></span> EduVerse 9</p><small>Independent educational project. Not an official NCERT website.</small></footer>
+
+<dialog id="lessonDialog">
+  <button class="close" id="closeDialog" aria-label="Close">×</button>
+  <div id="lessonContent"></div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
